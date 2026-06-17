@@ -22,8 +22,8 @@ import { useAuth } from "../contexts/AuthContext";
 
 // Razorpay configuration - Replace with your actual keys
 const RAZORPAY_CONFIG = {
-  key: "rzp_test_3TGjwTpqzzzyiz", // Replace with your Razorpay Key ID
-  secret: "DjZvJczdajxaQQAQF3so54Xx", // Replace with your Razorpay Secret Key
+  key: "rzp_test_T2klEjKw1YpKZQ", // Replace with your Razorpay Key ID
+  secret: "g0t3aRxkM4Zlk0gdP7OwMlHD", // Replace with your Razorpay Secret Key
   currency: "INR",
   name: "TICKETSHUB",
   description: "Event Ticket Booking",

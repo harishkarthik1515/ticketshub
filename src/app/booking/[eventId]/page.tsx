@@ -24,7 +24,7 @@ import { useAuth } from "../../../contexts/AuthContext";
 import Image from "next/image";
 
 const RAZORPAY_CONFIG = {
-  key: "rzp_test_3TGjwTpqzzzyiz",
+  key: "rzp_test_T2klEjKw1YpKZQ",
   currency: "INR",
   name: "TICKETSHUB",
   description: "Event Ticket Booking",
